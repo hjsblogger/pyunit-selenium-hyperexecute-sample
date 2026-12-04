@@ -35,7 +35,7 @@ class HyperTestPyUnitDocTest(unittest.TestCase):
 
         action = ActionChains(driver)
         wait = WebDriverWait(driver, 5)
-        driver.get('https://www.lambdatest.com/selenium-playground/')
+        driver.get('https://www.testmuai.com/selenium-playground/')
 
         element = driver.find_element(By.XPATH, "//a[.='Input Form Submit']")
         element.click()
@@ -90,7 +90,7 @@ class HyperTestPyUnitDocTest(unittest.TestCase):
         time.sleep(2)
 
         # Click on the Submit button
-        submit_button = self.driver.find_element(By.CSS_SELECTOR, ".btn")
+        submit_button = self.driver.find_element(By.XPATH, "//form[@id='seleniumform']//button[@type='submit']"")
         submit_button.click()
         time.sleep(2)
 
