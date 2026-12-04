@@ -90,7 +90,7 @@ class HyperTestPyUnitDocTest(unittest.TestCase):
         time.sleep(2)
 
         # Click on the Submit button
-        submit_button = self.driver.find_element(By.XPATH, "//form[@id='seleniumform']//button[@type='submit']"")
+        submit_button = self.driver.find_element(By.XPATH, "//form[@id='seleniumform']//button[@type='submit']")
         submit_button.click()
         time.sleep(2)
 
@@ -107,12 +107,7 @@ class HyperTestPyUnitDocTest(unittest.TestCase):
         action = ActionChains(driver)
         wait = WebDriverWait(driver, 5)
 
-        driver.get('https://www.lambdatest.com/selenium-playground/input-form-demo')
-
-        element = driver.find_element(By.XPATH, "//p[contains(.,'Progress Bar & Sliders')]")
-        element.click()
-        # wait.until(EC.element_to_be_clickable(element)).click()
-        time.sleep(3)
+        driver.get('https://www.testmuai.com/selenium-playground/')
 
         # Click on the Drag & Drop Sliders
         drag_drop = driver.find_element(By.XPATH, "//a[.='Drag & Drop Sliders']")
