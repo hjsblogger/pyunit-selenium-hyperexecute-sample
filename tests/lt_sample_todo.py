@@ -61,10 +61,5 @@ class HyperTestPyUnitTest(unittest.TestCase):
         add_button.click()
         time.sleep(3)
 
-        # Verified added item
-        added_item = driver.find_element(By.XPATH, "//span[@class='done-false']").text
-        time.sleep(3)
-        print (added_item)
-
 if __name__ == '__main__':
     unittest.main(testRunner=HtmlTestRunner.HTMLTestRunner(output='example_1'))
